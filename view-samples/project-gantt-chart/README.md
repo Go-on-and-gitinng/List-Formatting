@@ -32,7 +32,7 @@ The view should be sorted by `TaskStart`, ascending
 
 Solution|Author(s)
 --------|---------
-project-gantt-chart.json | [Geert de Kooter](https://github.com/gdk-max) ([@gdekooter](https://twitter.com/gdekooter))
+project-gantt-chart.json | [Geert de Kooter](https://github.com/gdk-max)
 
 ## Version history
 
@@ -51,4 +51,4 @@ Version|Date|Comments
 
 None
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/view-samples/project-gantt-chart" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/view-samples/project-gantt-chart" />

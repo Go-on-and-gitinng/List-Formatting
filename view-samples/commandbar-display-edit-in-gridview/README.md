@@ -14,7 +14,7 @@ This can be applied to any view.
 
 Solution|Author(s)
 --------|---------
-commandbar-display-edit-in-gridview.json| [Tetsuya Kawahara](https://github.com/tecchan1107) ([@techan_k](https://twitter.com/techan_k))
+commandbar-display-edit-in-gridview.json | [Tetsuya Kawahara](https://github.com/tecchan1107)
 
 ## Version history
 
@@ -38,4 +38,4 @@ Version |Date             |Comments
 
   If you frequently edit file property values in grid view and want to edit them in grid view right from the command bar, try using this sample.
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/view-samples/commandbar-display-edit-in-gridview" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/view-samples/commandbar-display-edit-in-gridview" />

@@ -21,7 +21,7 @@ Users         | Person or Group (multiple selection allowed)
 
 Solution|Author(s)
 --------|---------
-flashcards.json | [Anand Vadivelan](https://github.com/anandragav) ([@anandVragav](https://twitter.com/anandVragav))
+flashcards.json | [Anand Vadivelan](https://github.com/anandragav)
 
 ## Version history
 
@@ -37,4 +37,4 @@ Version|Date|Comments
 ## Additional notes
 
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/view-samples/flashcards" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/view-samples/flashcards" />

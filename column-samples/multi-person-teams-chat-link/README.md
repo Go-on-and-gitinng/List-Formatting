@@ -33,7 +33,7 @@ There are a few key differences when it comes to creating formats to be used wit
 
 Solution|Author(s)
 --------|---------
-multi-person-teams-chat-link.json | [Chris Kent](https://github.com/thechriskent) ([@thechriskent](https://twitter.com/thechriskent))
+multi-person-teams-chat-link.json | [Chris Kent](https://github.com/thechriskent)
 
 ## Version history
 
@@ -52,4 +52,4 @@ Version|Date|Comments
 - [Deep linking to a chat](https://docs.microsoft.com/en-us/microsoftteams/platform/concepts/build-and-test/deep-links#deep-linking-to-a-chat)
 
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/column-samples/multi-person-teams-chat-link" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/column-samples/multi-person-teams-chat-link" />

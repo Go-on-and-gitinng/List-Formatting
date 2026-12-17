@@ -19,7 +19,7 @@ This sample demonstrates basic row display with conditional logic to adjust the 
 
 Solution|Author(s)
 --------|---------
-status-blocks.json | [Eric Skaggs](https://github.com/skaggej) ([@skaggej](https://twitter.com/skaggej))
+status-blocks.json | [Eric Skaggs](https://github.com/skaggej)
 
 ## Version history
 
@@ -36,4 +36,4 @@ Version | Date | Comments
 ## Additional notes
 None
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/view-samples/status-blocks" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/view-samples/status-blocks" />

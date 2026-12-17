@@ -17,7 +17,7 @@ The purpose of this sample is to enhance the use of documentsets. Assuming you h
 
 Solution|Author(s)
 --------|---------
-generic-link-to-parent-documentset.json | [Geert de Kooter](https://github.com/gdk-max) ([@gdekooter](https://twitter.com/gdekooter))
+generic-link-to-parent-documentset.json | [Geert de Kooter](https://github.com/gdk-max)
 
 
 ## Version history
@@ -35,4 +35,4 @@ none
 
 **THIS CODE IS PROVIDED *AS IS* WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING ANY IMPLIED WARRANTIES OF FITNESS FOR A PARTICULAR PURPOSE, MERCHANTABILITY, OR NON-INFRINGEMENT.**
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/column-samples/generic-link-to-parent-documentset" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/column-samples/generic-link-to-parent-documentset" />

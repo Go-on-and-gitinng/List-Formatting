@@ -16,9 +16,9 @@ This format can be applied to a Number column. It is expected that the values wi
 
 Solution|Author(s)
 --------|---------
-number-heart-shading.json | [Tetsuya Kawahara](https://github.com/tecchan1107) ([@techan_k](https://twitter.com/techan_k))
-number-heart-shading-custom-color.json | [Tetsuya Kawahara](https://github.com/tecchan1107) ([@techan_k](https://twitter.com/techan_k))
-number-heart-shading-rainbow-color.json | [Tetsuya Kawahara](https://github.com/tecchan1107) ([@techan_k](https://twitter.com/techan_k))
+number-heart-shading.json | [Tetsuya Kawahara](https://github.com/tecchan1107)
+number-heart-shading-custom-color.json | [Tetsuya Kawahara](https://github.com/tecchan1107)
+number-heart-shading-rainbow-color.json | [Tetsuya Kawahara](https://github.com/tecchan1107)
 
 ## Version history
 
@@ -37,4 +37,4 @@ The SVG heart in this sample is based on a sample from the following site.
 
 - [d - SVG: Scalable Vector Graphics | MDN](https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/d)
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/column-samples/number-heart-shading" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/column-samples/number-heart-shading" />

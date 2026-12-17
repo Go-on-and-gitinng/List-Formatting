@@ -1,56 +1,68 @@
 # Update the Docs
 
-This documentation site is also open source and contributions like typo fixes, new articles, etc. are always welcome! The documents live in the same repo as the samples in the `docs` directory.
+Documentation contributions, clearer instructions, and typo fixes are welcome.
+The source articles remain in the repository's `docs` directory so they are
+readable on GitHub and reusable by the new Astro gallery.
 
-> Docs in the groupings directory are auto generated using MDLooper (see Tool considerations below for details) and edits to these docs should not be made directly. Any samples you submit will be added to these when your Pull Request is accepted.
+## Writing documentation
 
-> Items in the tools/html-formatter-generator are part of the tool build and should not be edited directly. If you are interested in contributing to the HTML to Formatter Generator tool, please consult the [./tools.md](Tool contribution guide) for details.
+Edit an existing Markdown article or propose a focused new one. Use descriptive
+headings, relative links, and images from `docs/img`. The gallery converts
+relative links, tables, and existing indented admonitions when generating pages.
 
-## Writing docs
+Keep sample-specific instructions in the sample's README and its
+`assets/sample.json` metadata. The gallery derives sample lists and reference
+groupings from those files; do not hand-edit old generated lists to add a sample.
 
-#### Updating existing docs
-#### Creating new docs
-#### Adding / referencing images
-#### Advanced stuff
+Include requirements, internal column names, permissions, and where each JSON
+definition belongs. Multi-file forms need separate Header, Body, and Footer
+instructions. A screenshot is helpful, but it does not replace setup steps.
 
-If you want to do more than just write or edit documentation, please ask first. This includes things like:
+## Build and validate the gallery
 
-- Adding new MkDocs plugins
-- Altering primary logos
-- Changing theme values
-- Adding functionality through configuration or scripting
+The replacement site uses Astro and Node.js 22.19 or newer. From the repository:
 
-To ask, just go to the repository and add an issue as a question. The goal isn't to stop awesome stuff, it's just to make sure there aren't conflicts or over complications.
+```powershell
+Set-Location site
+npm ci
+npm run dev -- --port 4337
+```
 
-### Building docs locally
+Open `http://127.0.0.1:4337/List-Formatting/`. Before submitting site changes:
 
-Building the documentation locally can be helpful to see the changes you are making and to verify there are no issues being introduced. However, this is **not requred** for doc contributions. However, this will be done as part of reviewing any pull requests that contain changes or additions to the documentation.
+```powershell
+npm run validate:samples
+npm test
+npm run check
+npm run build
+npm run test:e2e
+```
 
-The PnP List Formatting repository uses [MkDocs](https://www.mkdocs.org/) to build this documentation site. There is some initial setup required but you should only have to do it once.
+The production build checks internal links and assets. Browser tests use their
+own preview server; stop a manual server on port 4337 before running them.
+See the [gallery development guide](../../GALLERY-DEVELOPMENT.md) for dependency requirements,
+schema validation, cost controls, and deployment.
 
-#### Prerequisites
+## Publishing
 
-To [install MkDocs](https://www.mkdocs.org/#installation) you'll need [Python](https://docs.python.org/3/using/windows.html#windows-full) (3.7.1+) and pip (generally included with Python). You can use other package managers if you wish, but the instructions below assume the use of pip.
+Local development and builds do not publish anything. The initial review
+version is deployed only through a manual GitHub Actions workflow after approval.
+The case-sensitive public base path is `/List-Formatting/`.
 
-#### Installing MkDocs and related plugins
+Astro is the only supported documentation build and publishing path. Use the
+[deployment workflow](../../.github/workflows/deploy-gallery.yml), not an
+independent local publisher. Existing public guide and grouping routes are
+retained by Astro.
 
-Using a command prompt / terminal execute the following commands:
+## Legacy HTML-to-Formatter tool
 
-- Install MkDocs
-  - `pip install mkdocs`
-- Install the Material theme
-  - `pip install mkdocs-material`
-- Install the Markdown Extra Data plugin
-  - `pip install mkdocs-markdownextradata-plugin`
+The deprecated tool's prebuilt static assets are preserved under their existing
+URL. Normal gallery builds do not install or rebuild its legacy dependencies.
+For modern conversion and editing, use Jsonify and SP Formatter.
 
-#### Serving the documentation locally
+## Contributing to tools
 
-Using a command prompt / terminal execute the following command:
+SP Formatter and Jsonify accept changes in their own repositories. Read the
+[tool contribution guide](./tools.md) and [tools overview](../tools/index.md).
 
-`mkdocs serve`
-
-Navigate to http://127.0.0.1:8000 in a browser to see the documentation. As you save documents you should see the pages refresh with your changes.
-
-## Tool considerations
-
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/docs/contributing/docs" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/docs/contributing/docs" />

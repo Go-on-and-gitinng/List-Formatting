@@ -17,7 +17,7 @@ Adding a new list using the Employee Onboarding template will provide all the fi
 
 Solution|Author(s)
 --------|---------
-employee-onboarding-steps.json | [Chris Kent](https://github.com/thechriskent) ([@thechriskent](https://twitter.com/thechriskent))
+employee-onboarding-steps.json | [Chris Kent](https://github.com/thechriskent)
 
 ## Version history
 
@@ -30,4 +30,4 @@ Version|Date|Comments
 
 ---
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/view-samples/employee-onboarding-steps" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/view-samples/employee-onboarding-steps" />

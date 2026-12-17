@@ -26,8 +26,8 @@ Red | Choice - check allow multiple selections and check "Allow 'Fill-in' choice
 
 Solution|Author(s)
 --------|---------
-tic-tac-toe.json | [André Lage](https://github.com/aaclage) ([@aaclage](https://twitter.com/aaclage))
-tic-tac-toe-arrows.json | [André Lage](https://github.com/aaclage) ([@aaclage](https://twitter.com/aaclage))
+tic-tac-toe.json | [André Lage](https://github.com/aaclage)
+tic-tac-toe-arrows.json | [André Lage](https://github.com/aaclage)
 
 ## Version history
 
@@ -44,4 +44,4 @@ Version|Date|Comments
 ## Additional notes
 None
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/view-samples/tic-tac-toe" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/view-samples/tic-tac-toe" />

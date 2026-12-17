@@ -20,7 +20,7 @@ This sample demonstrates creating a basic person card. You can use this as a qui
 
 Solution|Author(s)
 --------|---------
-person-cards.json | [David Ramalho](https://github.com/DRamalho92) ([@davRamalho](https://twitter.com/davRamalho))
+person-cards.json | [David Ramalho](https://github.com/DRamalho92)
 
 ## Version history
 
@@ -37,4 +37,4 @@ If you intend to add a sample list of this list formatting, take a look at the f
 
 - http://sharepoint-tricks.com/apply-view-formatting-of-staff-with-powershell/
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/view-samples/person-cards" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/view-samples/person-cards" />

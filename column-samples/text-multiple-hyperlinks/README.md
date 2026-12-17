@@ -19,7 +19,7 @@ Using this sample you can have multiple hyperlinks in a single field.
 
 Solution|Author(s)
 --------|---------
-text-multiple-hyperlinks.json | [Geert de Kooter](https://github.com/gdk-max) ([@gdekooter](https://twitter.com/gdekooter))
+text-multiple-hyperlinks.json | [Geert de Kooter](https://github.com/gdk-max)
 
 ## Version history
 
@@ -36,4 +36,4 @@ Version|Date|Comments
 ## Additional notes
 None
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/column-samples/text-multiple-hyperlinks" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/column-samples/text-multiple-hyperlinks" />

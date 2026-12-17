@@ -15,7 +15,7 @@ This sample demonstrates how to display multiple selected persons from existing 
 
 Solution|Author(s)
 --------|---------
-person-circle-header.json | [Andre Lage](https://github.com/aaclage) ([@aaclage](https://twitter.com/aaclage))
+person-circle-header.json | [Andre Lage](https://github.com/aaclage)
 
 ## Version history
 
@@ -26,4 +26,4 @@ Version |Date             |Comments
 ## Disclaimer
 **THIS CODE IS PROVIDED *AS IS* WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING ANY IMPLIED WARRANTIES OF FITNESS FOR A PARTICULAR PURPOSE, MERCHANTABILITY, OR NON-INFRINGEMENT.**
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/form-samples/person-circle-header" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/form-samples/person-circle-header" />

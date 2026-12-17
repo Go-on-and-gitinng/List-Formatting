@@ -62,7 +62,7 @@ Invoke-PnPSiteTemplate -Path FruitTemplate.xml
 
 Solution|Author(s)
 --------|---------
-contenttype-variations.json | [Chris Kent](https://github.com/thechriskent) ([@thechriskent](https://twitter.com/thechriskent))
+contenttype-variations.json | [Chris Kent](https://github.com/thechriskent)
 
 ## Version history
 
@@ -82,4 +82,4 @@ Using the `customRowAction` with an `action` of `defaultClick` creates a great w
 
 The image's src attribute uses the `@currentWeb` token to ensure that regardless of where the format is rendered, the images will be pulled from the fruit folder in the Documents library for the site.
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/view-samples/contenttype-variations" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/view-samples/contenttype-variations" />

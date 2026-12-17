@@ -13,7 +13,7 @@ This format can be applied to any column. It expects a number column called `Thr
 
 Solution|Author(s)
 --------|---------
-number-localization.json | [Chris Kent](https://github.com/thechriskent) ([@thechriskent](https://twitter.com/thechriskent))
+number-localization.json | [Chris Kent](https://github.com/thechriskent)
 
 ## Version history
 
@@ -30,4 +30,4 @@ Version|Date|Comments
 
 - [Use column formatting to customize SharePoint](https://docs.microsoft.com/en-us/sharepoint/dev/declarative-customization/column-formatting)
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/column-samples/number-localization" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/column-samples/number-localization" />

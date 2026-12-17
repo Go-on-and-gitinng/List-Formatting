@@ -22,7 +22,7 @@ To use custom values, simply to a find and replace with your equivalent values.
 
 Solution|Author(s)
 --------|---------
-generic-gauge.json | [Chris Kent](https://github.com/thechriskent) ([@thechriskent](https://twitter.com/thechriskent))
+generic-gauge.json | [Chris Kent](https://github.com/thechriskent)
 
 ## Version history
 
@@ -39,4 +39,4 @@ Version|Date|Comments
 
 - [Use column formatting to customize SharePoint](https://docs.microsoft.com/en-us/sharepoint/dev/declarative-customization/column-formatting)
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/column-samples/generic-gauge" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/column-samples/generic-gauge" />

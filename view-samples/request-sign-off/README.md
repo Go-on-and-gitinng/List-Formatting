@@ -55,7 +55,7 @@ See the [SharePoint site design and site script overview article](https://docs.m
 
 ### Update the Flow ID in the View Formatter JSON
 
-The View Formatter JSON ([request-signoff.json](request-signoff.json)) defines a button labeled Request Sign Off that executes a Flow.  To make it execute the Flow you just imported, follow these steps.
+The View Formatter JSON ([request-sign-off.json](request-sign-off.json)) defines a button labeled Request Sign Off that executes a Flow.  To make it execute the Flow you just imported, follow these steps.
 
 1. Replace the **actionParams id value** (shown below) with the ID of the Flow you imported and configured in the steps above.
 
@@ -75,7 +75,7 @@ The View Formatter JSON ([request-signoff.json](request-signoff.json)) defines a
 
 Solution|Author(s)
 --------|---------
-request-sign-off.json | [Lincoln DeMaris](https://github.com/ldemaris) ([@LincedLists](https://twitter.com/LincedLists)), [Todd Baginski](https://github.com/TBag) ([@TBag](https://twitter.com/tbag)), Justin So, Tyler Lui
+request-sign-off.json | [Lincoln DeMaris](https://github.com/ldemaris), [Todd Baginski](https://github.com/TBag), Justin So, Tyler Lui
 
 ## Version history
 
@@ -92,4 +92,4 @@ Version|Date|Comments
 ## Additional notes
 None
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/view-samples/request-sign-off" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/view-samples/request-sign-off" />

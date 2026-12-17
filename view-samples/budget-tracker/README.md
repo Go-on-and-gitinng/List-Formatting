@@ -69,8 +69,8 @@ After the script has successfully run you will see the following screen.
 
 Solution|Author(s)
 --------|---------
-budget-tracker.json | [Todd Baginski](https://github.com/TBag) ([@TBag](https://twitter.com/tbag)), Chris McNulty ([@cmcnulty2000](https://twitter.com/cmcnulty2000)), Chad Liu, Damian Gibbs, Randy Wang
-budget-tracker-activity-milestone.json | [Todd Baginski](https://github.com/TBag) ([@TBag](https://twitter.com/tbag)), Chris McNulty ([@cmcnulty2000](https://twitter.com/cmcnulty2000)), Chad Liu, Damian Gibbs, Randy Wang
+budget-tracker.json | [Todd Baginski](https://github.com/TBag), Chris McNulty, Chad Liu, Damian Gibbs, Randy Wang
+budget-tracker-activity-milestone.json | [Todd Baginski](https://github.com/TBag), Chris McNulty, Chad Liu, Damian Gibbs, Randy Wang
 
 ## Version history
 
@@ -84,4 +84,4 @@ Version|Date|Comments
 
 ---
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/view-samples/budget-tracker" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/view-samples/budget-tracker" />

@@ -23,7 +23,7 @@ The size of the tile can be adjusted by changing the width and height values.
 
 Solution|Author(s)
 --------|---------
-product-gallery.json | [Rk Menon](https://github.com/rk-menon) ([@rkmenons1](https://twitter.com/rkmenons1))
+product-gallery.json | [Rk Menon](https://github.com/rk-menon)
 
 ## Version history
 
@@ -34,4 +34,4 @@ Version|Date|Comments
 ## Disclaimer
 **THIS CODE IS PROVIDED *AS IS* WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING ANY IMPLIED WARRANTIES OF FITNESS FOR A PARTICULAR PURPOSE, MERCHANTABILITY, OR NON-INFRINGEMENT.**
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/view-samples/product-gallery" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/view-samples/product-gallery" />

@@ -19,7 +19,7 @@ Demonstrates creating a button to register for a course. It checks if the course
 
 Solution|Author(s)
 --------|---------
-text-course-registration.json | [Dennis](https://github.com/expiscornovus) ([@expiscornovus](https://twitter.com/expiscornovus)), [Chris Kent](https://github.com/thechriskent) ([@thechriskent](https://twitter.com/thechriskent))
+text-course-registration.json | [Dennis](https://github.com/expiscornovus), [Chris Kent](https://github.com/thechriskent)
 
 ## Version history
 
@@ -36,4 +36,4 @@ Version |Date          |Comments
 
 ## Additional notes
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/column-samples/text-course-registration" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/column-samples/text-course-registration" />

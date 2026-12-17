@@ -3,7 +3,7 @@
 ## Summary
 This sample demonstrates formatting items differently based on the current day of the week. As there is no default "WEEKDAY" function in list formatting, we use the date stamp and some math to calculate the day of the week manually.
 
-![screenshot of the sample (on a Sunday)](./assets/screenshot-sunday.png)
+![screenshot of the sample](./assets/screenshot.png)
 
 ![screenshot of the sample (on a Wednesday)](./assets/screenshot-wednesday.png)
 
@@ -76,4 +76,4 @@ Version|Date|Comments
 ## Disclaimer
 **THIS CODE IS PROVIDED *AS IS* WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING ANY IMPLIED WARRANTIES OF FITNESS FOR A PARTICULAR PURPOSE, MERCHANTABILITY, OR NON-INFRINGEMENT.**
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/view-samples/highlight-rows-current-weekday" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/view-samples/highlight-rows-current-weekday" />

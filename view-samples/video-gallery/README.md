@@ -26,7 +26,7 @@ Tool          | Choice
 
 Solution|Author(s)
 --------|---------
-video-gallery.json | [Anand Ragav](https://github.com/anandragav) ([@anandVragav](https://twitter.com/anandVragav))
+video-gallery.json | [Anand Ragav](https://github.com/anandragav)
 
 ## Version history
 
@@ -41,4 +41,4 @@ Version|Date|Comments
 
 ## Additional notes
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/view-samples/video-gallery" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/view-samples/video-gallery" />

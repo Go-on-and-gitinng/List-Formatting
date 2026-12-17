@@ -16,8 +16,8 @@ An alternate version (number-gauge-reversed) has been provided for scenarios whe
 
 Solution|Author(s)
 --------|---------
-number-gauge.json | [Chris Kent](https://github.com/thechriskent) ([@thechriskent](https://twitter.com/thechriskent))
-number-gauge-reversed.json | [Chris Kent](https://github.com/thechriskent) ([@thechriskent](https://twitter.com/thechriskent))
+number-gauge.json | [Chris Kent](https://github.com/thechriskent)
+number-gauge-reversed.json | [Chris Kent](https://github.com/thechriskent)
 
 ## Version history
 
@@ -34,4 +34,4 @@ Version|Date|Comments
 
 - [Use column formatting to customize SharePoint](https://docs.microsoft.com/en-us/sharepoint/dev/declarative-customization/column-formatting)
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/column-samples/number-gauge" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/column-samples/number-gauge" />

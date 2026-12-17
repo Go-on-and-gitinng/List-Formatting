@@ -16,7 +16,7 @@ By using the Fluent UI color classes for themes, we can ensure our format looks 
 
 Solution|Author(s)
 --------|---------
-person-currentuser-rowclass.json | [Chris Kent](https://github.com/thechriskent) ([@thechriskent](https://twitter.com/thechriskent))
+person-currentuser-rowclass.json | [Chris Kent](https://github.com/thechriskent)
 
 ## Version history
 
@@ -39,9 +39,9 @@ Column Format samples shown above:
 - [yesno-checkbox](../../column-samples/yesno-checkbox)
 - [text-strikethrough](../../column-samples/text-strikethrough)
 - [number-data-bar](../../column-samples/number-data-bar)
-- [person-currentuser-format](../../column-samples/person-currentuser-format)
+- [person-currentuser](../../column-samples/person-currentuser)
 - [date-range-format](../../column-samples/date-range-format)
 
 A similar sample is available for use with multi-select person fields: [multi-person-currentuser-rowclass](../multi-person-currentuser-rowclass)
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/view-samples/person-currentuser-rowclass" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/view-samples/person-currentuser-rowclass" />

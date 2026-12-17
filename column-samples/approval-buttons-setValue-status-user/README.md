@@ -14,16 +14,17 @@ Key points:
 
 |Type|Internal Name|Required|Additional Information
 |---|---|:---:|---|
-|Calculated|Approval|Yes| Apply [approval-buttons-setValue-status-user.json](./approval-buttons-setValue-status-user.json) to this column
+|Any (see below)|Approval|Yes| Apply [approval-buttons-setValue-status-user.json](./approval-buttons-setValue-status-user.json) to this column
 |Choice|ItemStatus|No| Choice values needed: (Pending / Approved / Rejected) Default: Pending
 |Person or Group|ApprovalActionBy|No|Single selection
 
+- The format can be applied to any column, although it is recommended to add it to a calculated column with a `=""` formula
 
 ## Sample
 
 Solution|Author(s)
 --------|---------
-approval-buttons-setValue-status-user.json | [Michel Mendes](https://github.com/michelcarlo) [(@michelcarlo)](https://twitter.com/michelcarlo)
+approval-buttons-setValue-status-user.json | [Michel Mendes](https://github.com/michelcarlo)
 
 ## Version history
 
@@ -35,4 +36,4 @@ Version |Date          |Comments
 **THIS CODE IS PROVIDED *AS IS* WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING ANY IMPLIED WARRANTIES OF FITNESS FOR A PARTICULAR PURPOSE, MERCHANTABILITY, OR NON-INFRINGEMENT.**
 ##
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/column-samples/approval-buttons-setValue-status-user" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/column-samples/approval-buttons-setValue-status-user" />

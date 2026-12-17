@@ -39,7 +39,7 @@ The view shows a static map image of the Destination column. You need to enter a
 
 Solution|Author(s)
 --------|---------
-travel-request.json | [Miguel Verweij](https://github.com/miguelverweij) ([@MiguelVerweij](https://twitter.com/MiguelVerweij))
+travel-requests.json | [Miguel Verweij](https://github.com/miguelverweij)
 
 ## Version history
 
@@ -50,4 +50,4 @@ Version |Date              |Comments
 ## Disclaimer
 **THIS CODE IS PROVIDED *AS IS* WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING ANY IMPLIED WARRANTIES OF FITNESS FOR A PARTICULAR PURPOSE, MERCHANTABILITY, OR NON-INFRINGEMENT.**
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/view-samples/travel-requests" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/view-samples/travel-requests" />

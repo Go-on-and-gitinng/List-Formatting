@@ -20,7 +20,7 @@ Short summary on functionality and details to help explain the format.
 
 Solution|Author(s)
 --------|---------
-json-file-name.json | [Author Name](https://github.com/YOURGITHUBUSERNAME) ([@yourtwitterhandle](https://twitter.com/YOURTWITTERHANDLE))
+json-file-name.json | [Author Name](https://github.com/YOURGITHUBUSERNAME)
 
 
 ## Version history
@@ -39,5 +39,5 @@ Version|Date|Comments
 Any potential additional notes to get included in the readme around the sample with additional pictures etc.
 
 
-> Update telemetry url below to place your sample name at the end then remove this line
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/column-samples/readme-template" />
+> Required: Keep the tracking image as the final line of the README. Replace `readme-template` so the suffix after `/list-formatting/` exactly matches the sample folder's repository-relative path (for example, `column-samples/date-range-format`), then remove this instruction.
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/column-samples/readme-template" />

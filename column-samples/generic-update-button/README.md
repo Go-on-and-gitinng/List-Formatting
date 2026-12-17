@@ -36,14 +36,14 @@ This format can be applied to any column type but expects the following columns 
 
 Solution|Author(s)
 --------|---------
-generic-update-button.json | [Tetsuya Kawahara](https://github.com/tecchan1107) ([@techan_k](https://twitter.com/techan_k))
-generic-update-button-theme-color-filled-icon-text.json | [Tetsuya Kawahara](https://github.com/tecchan1107) ([@techan_k](https://twitter.com/techan_k))
-generic-update-button-theme-color-filled-icon.json | [Tetsuya Kawahara](https://github.com/tecchan1107) ([@techan_k](https://twitter.com/techan_k))
-generic-update-button-theme-color-filled-text.json | [Tetsuya Kawahara](https://github.com/tecchan1107) ([@techan_k](https://twitter.com/techan_k))
-generic-update-button-OK-NG-border-text.json | [Tetsuya Kawahara](https://github.com/tecchan1107) ([@techan_k](https://twitter.com/techan_k))
-generic-update-button-OK-NG-filled-icon-text.json | [Tetsuya Kawahara](https://github.com/tecchan1107) ([@techan_k](https://twitter.com/techan_k))
-generic-update-button-OK-NG-filled-icon.json | [Tetsuya Kawahara](https://github.com/tecchan1107) ([@techan_k](https://twitter.com/techan_k))
-generic-update-button-OK-NG-filled-text.json | [Tetsuya Kawahara](https://github.com/tecchan1107) ([@techan_k](https://twitter.com/techan_k))
+generic-update-button.json | [Tetsuya Kawahara](https://github.com/tecchan1107)
+generic-update-button-theme-color-filled-icon-text.json | [Tetsuya Kawahara](https://github.com/tecchan1107)
+generic-update-button-theme-color-filled-icon.json | [Tetsuya Kawahara](https://github.com/tecchan1107)
+generic-update-button-theme-color-filled-text.json | [Tetsuya Kawahara](https://github.com/tecchan1107)
+generic-update-button-OK-NG-border-text.json | [Tetsuya Kawahara](https://github.com/tecchan1107)
+generic-update-button-OK-NG-filled-icon-text.json | [Tetsuya Kawahara](https://github.com/tecchan1107)
+generic-update-button-OK-NG-filled-icon.json | [Tetsuya Kawahara](https://github.com/tecchan1107)
+generic-update-button-OK-NG-filled-text.json | [Tetsuya Kawahara](https://github.com/tecchan1107)
 
 ## Version history
 
@@ -54,4 +54,4 @@ Version |Date          |Comments
 ## Disclaimer
 **THIS CODE IS PROVIDED *AS IS* WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING ANY IMPLIED WARRANTIES OF FITNESS FOR A PARTICULAR PURPOSE, MERCHANTABILITY, OR NON-INFRINGEMENT.**
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/column-samples/generic-update-button" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/column-samples/generic-update-button" />

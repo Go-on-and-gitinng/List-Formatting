@@ -19,7 +19,7 @@ CustomTags | Choice ("Allow multiple selections" to yes and check "Can add value
 
 Solution|Author(s)
 --------|---------
-search-within-tags.json | [André Lage](https://github.com/aaclage) ([@aaclage](https://twitter.com/aaclage))
+search-within-tags.json | [André Lage](https://github.com/aaclage)
 
 ## Version history
 
@@ -31,4 +31,4 @@ Version|Date|Comments
 ## Disclaimer
 **THIS CODE IS PROVIDED *AS IS* WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING ANY IMPLIED WARRANTIES OF FITNESS FOR A PARTICULAR PURPOSE, MERCHANTABILITY, OR NON-INFRINGEMENT.**
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/view-samples/search-within-tags" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/view-samples/search-within-tags" />

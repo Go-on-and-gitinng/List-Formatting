@@ -22,7 +22,7 @@ The size of the tile can be adjusted by changing the width and height values.
 
 Solution|Author(s)
 --------|---------
-document-library-gallery-card.json | [Niket Jain](https://github.com/NiketJain) ([@niketjain2002](https://twitter.com/niketjain2002))
+document-library-gallery-card.json | [Niket Jain](https://github.com/NiketJain)
 
 ## Version history
 
@@ -33,4 +33,4 @@ Version|Date|Comments
 ## Disclaimer
 **THIS CODE IS PROVIDED *AS IS* WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING ANY IMPLIED WARRANTIES OF FITNESS FOR A PARTICULAR PURPOSE, MERCHANTABILITY, OR NON-INFRINGEMENT.**
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/view-samples/document-library-gallery-card" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/view-samples/document-library-gallery-card" />

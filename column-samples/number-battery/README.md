@@ -15,9 +15,9 @@ This format can be applied to a Number column. It is expected that the values wi
 
 Solution|Author(s)
 --------|---------
-number-battery.json | [Tetsuya Kawahara](https://github.com/tecchan1107) ([@techan_k](https://twitter.com/techan_k))
-number-battery-normal-color.json | [Tetsuya Kawahara](https://github.com/tecchan1107) ([@techan_k](https://twitter.com/techan_k))
-number-battery-unicorn-color.json | [Tetsuya Kawahara](https://github.com/tecchan1107) ([@techan_k](https://twitter.com/techan_k))
+number-battery.json | [Tetsuya Kawahara](https://github.com/tecchan1107)
+number-battery-normal-color.json | [Tetsuya Kawahara](https://github.com/tecchan1107)
+number-battery-unicorn-color.json | [Tetsuya Kawahara](https://github.com/tecchan1107)
 
 ## Version history
 
@@ -29,4 +29,4 @@ Version |Date          |Comments
 ## Disclaimer
 **THIS CODE IS PROVIDED *AS IS* WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING ANY IMPLIED WARRANTIES OF FITNESS FOR A PARTICULAR PURPOSE, MERCHANTABILITY, OR NON-INFRINGEMENT.**
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/column-samples/number-battery" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/column-samples/number-battery" />

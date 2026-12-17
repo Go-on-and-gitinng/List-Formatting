@@ -16,7 +16,7 @@ This format expects to be applied to a multiple selection person column.
 
 Solution|Author(s)
 --------|---------
-multi-person-mailto.json | [Ganesh Sanap](https://github.com/ganesh-sanap) ([@ganeshsanap20](https://twitter.com/ganeshsanap20))
+multi-person-mailto.json | [Ganesh Sanap](https://github.com/ganesh-sanap)
 
 ## Version history
 
@@ -28,4 +28,4 @@ Version |Date          |Comments
 
 **THIS CODE IS PROVIDED *AS IS* WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING ANY IMPLIED WARRANTIES OF FITNESS FOR A PARTICULAR PURPOSE, MERCHANTABILITY, OR NON-INFRINGEMENT.**
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/column-samples/multi-person-mailto" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/column-samples/multi-person-mailto" />

@@ -21,7 +21,7 @@ The solution was demonstrated and recorded in the General M365 Dev SIG call - 18
 
 Solution|Author(s)
 --------|---------
-comment-count.json | [Chris Kent](https://github.com/thechriskent) ([@thechriskent](https://twitter.com/thechriskent))
+comment-count.json | [Chris Kent](https://github.com/thechriskent)
 
 ## Version history
 
@@ -37,4 +37,4 @@ Version|Date|Comments
 
 ## Additional notes
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/column-samples/comment-count" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/column-samples/comment-count" />

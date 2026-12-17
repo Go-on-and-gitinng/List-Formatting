@@ -12,7 +12,7 @@ This format can be applied to a Yes/No column.
 
 Solution|Author(s)
 --------|---------
-yesno-icon-color.json | [Tetsuya Kawahara](https://github.com/tecchan1107) ([@techan_k](https://twitter.com/techan_k))
+yesno-icon-color.json | [Tetsuya Kawahara](https://github.com/tecchan1107)
 
 ## Version history
 
@@ -29,4 +29,4 @@ Version |Date              |Comments
 
 - [Fluent UI Icons](https://developer.microsoft.com/en-us/fluentui#/styles/web/icons)
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/column-samples/yesno-icon-color" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/column-samples/yesno-icon-color" />

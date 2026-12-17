@@ -14,7 +14,7 @@ You can use this formatting when you want to share your screen for a demo and do
 
 Solution|Author(s)
 --------|---------
-generic-blurred.json| [Julien Aubert](https://github.com/JulienVLC) ([@JulienAubertVLC](https://twitter.com/JulienAubertVLC))
+generic-blurred.json | [Julien Aubert](https://github.com/JulienVLC)
 
 ## Version history
 
@@ -31,4 +31,4 @@ Version|Date|Comments
 
 - [Use column formatting to customize SharePoint](https://docs.microsoft.com/sharepoint/dev/declarative-customization/column-formatting)
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/column-samples/generic-blurred" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/column-samples/generic-blurred" />

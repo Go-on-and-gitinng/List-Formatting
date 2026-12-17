@@ -32,7 +32,7 @@ The Gobble column above is where the YouTube shortcode goes. Both the Title and 
 
 Solution|Author(s)
 --------|---------
-video-navigator.json | [Chris Kent](https://github.com/thechriskent) ([@thechriskent](https://twitter.com/thechriskent))
+video-navigator.json | [Chris Kent](https://github.com/thechriskent)
 
 ## Version history
 
@@ -45,4 +45,4 @@ Version|Date|Comments
 
 ---
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/view-samples/video-navigator" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/view-samples/video-navigator" />

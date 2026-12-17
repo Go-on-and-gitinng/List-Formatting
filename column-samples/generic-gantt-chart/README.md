@@ -64,8 +64,8 @@ Set one of the following formulas for the `GanttChart` column.
 
 Solution|Author(s)
 --------|---------
-generic-gantt-chart.json | [Tetsuya Kawahara](https://github.com/tecchan1107) ([@techan_k](https://twitter.com/techan_k))
-generic-gantt-chart-ddMMyyyy.json | [Tetsuya Kawahara](https://github.com/tecchan1107) ([@techan_k](https://twitter.com/techan_k))
+generic-gantt-chart.json | [Tetsuya Kawahara](https://github.com/tecchan1107)
+generic-gantt-chart-ddMMyyyy.json | [Tetsuya Kawahara](https://github.com/tecchan1107)
 
 ## Version history
 
@@ -86,4 +86,4 @@ Version |Date              |Comments
 
     ![screenshot of the create column screen](./assets/create-column-screen.png)
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/column-samples/generic-gantt-chart" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/column-samples/generic-gantt-chart" />

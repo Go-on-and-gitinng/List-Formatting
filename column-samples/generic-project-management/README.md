@@ -60,9 +60,9 @@ Combining more than one of the above formats in a single listview can easily tra
 
 Solution|Author(s)
 --------|---------
-generic-project-management.json | [S Merchant](https://github.com/sohailmerchant) ([@sohailmerchant](https://twitter.com/sohailmerchant))
-risk-level-change-status.json | [S Merchant](https://github.com/sohailmerchant) ([@sohailmerchant](https://twitter.com/sohailmerchant))
-risk-score.json | [S Merchant](https://github.com/sohailmerchant) ([@sohailmerchant](https://twitter.com/sohailmerchant))
+generic-project-management.json | [S Merchant](https://github.com/sohailmerchant)
+risk-level-change-status.json | [S Merchant](https://github.com/sohailmerchant)
+risk-score.json | [S Merchant](https://github.com/sohailmerchant)
 
 ## Version history
 
@@ -81,4 +81,4 @@ Version|Date|Comments
 
 > Additional versions using Abstract Tree Syntax (AST) are also provided for environments where the Excel-style expressions are not supported.
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/column-samples/generic-project-management" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/column-samples/generic-project-management" />

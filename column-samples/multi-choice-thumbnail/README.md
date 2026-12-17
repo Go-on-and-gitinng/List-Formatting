@@ -1,9 +1,11 @@
-<p align="center">
-<img src="./assets/Thumbnail.png" width="80%">
-</p>
+# Multi-choice Thumbnail
 
-## WHAT IS IT?
-This tutorial will help you create a multiple thumbnail through images URLs listed in a **multiple choice column**. To achieve this result, you can implement one of the following column formatting options:
+## Summary
+This tutorial will help you create multiple thumbnails through images URLs listed in a **multiple choice column**.
+
+![screenshot of the sample](./assets/screenshot.png)
+
+To achieve this result, you can implement one of the following column formatting options:
 
 **1. Basic thumbnail**: each URL is displayed with its own miniature and a little button to open each image through your default web browser.
 
@@ -17,6 +19,8 @@ Examples of images URLs are:
 - ✔️ https://cdn.example.com/media/cms/images/helloworld.webp (external domain)
 - ✔️ https://contoso.sharepoint.com/sites/marketing/Document-Library/Images/helloworld.png (SharePoint)
 
+## View requirements
+
 ### Column width and user interface
 Both samples illustrated below have a column **min-width of 730px**, to allow an optimal user interface both for a list view and the **OOTB** Microsoft Lists form. If your multiple thumbnail appears as partially cut, select the right edge of column header, drag to the right and increase its width. [Save](https://support.microsoft.com/office/create-or-change-the-view-of-a-list-25393905-087c-4b0a-9fb4-5c1e165b99b7) your view to keep current column settings. 
 
@@ -27,7 +31,7 @@ Both samples illustrated below have a column **min-width of 730px**, to allow an
 ***
 
 ### 1) Basic thumbnail: how to
-The basic thumbnail template requires only one **multiple choice column**, with custom values allowed or not. After creating a multiple choice column, apply the JSON code available [**here**](./multi-choice-thumbnail-basic.json).
+The basic thumbnail template requires only one **multiple choice column**, with custom values allowed or not. After creating a multiple choice column, apply the JSON code available [**here**](./multi-choice-thumbnail.json).
 
 <img src="./assets/Basic-Thumbnail-Desc.png">
 
@@ -65,8 +69,8 @@ If you are wondering what's happening when a user clicks on a miniature, here is
 
 Solution|Author(s)
 --------|---------
-multi-choice-thumbnail-basic.json | [Federico Sapia](https://github.com/Fedes365) ([LinkedIn](https://www.linkedin.com/in/federicosapia/))
-multi-choice-thumbnail-advanced.json | [Federico Sapia](https://github.com/Fedes365) ([LinkedIn](https://www.linkedin.com/in/federicosapia/))
+multi-choice-thumbnail.json | [Federico Sapia](https://github.com/Fedes365)
+multi-choice-thumbnail-advanced.json | [Federico Sapia](https://github.com/Fedes365)
 
 ## Version history
 
@@ -77,4 +81,4 @@ Version |Date              |Comments
 ## Disclaimer
 **THIS CODE IS PROVIDED *AS IS* WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING ANY IMPLIED WARRANTIES OF FITNESS FOR A PARTICULAR PURPOSE, MERCHANTABILITY, OR NON-INFRINGEMENT.**
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/column-samples/multi-choice-thumbnail" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/column-samples/multi-choice-thumbnail" />

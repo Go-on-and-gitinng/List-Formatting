@@ -19,13 +19,14 @@ Apply a Group By on the Question column in your view.
 
 Solution|Author(s)
 --------|---------
-faq-accordion.json | [Anand Vadivelan](https://github.com/anandragav) ([@anandVragav](https://twitter.com/anandVragav))
+faq-accordion.json | [Anand Vadivelan](https://github.com/anandragav)
 
 ## Version history
 
 Version |Date              |Comments
 --------|------------------|--------------------------------
 1.0     |July 9, 2021  |Initial release
+1.1     |September 3, 2024  |Fixed layout corruption caused by updates to SharePoint and Microsoft Lists
 
 
 ## Disclaimer
@@ -39,4 +40,4 @@ Version |Date              |Comments
 
     ![screenshot of the edit view sceen](./assets/edit-view-screen.png)
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/view-samples/faq-accordion" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/view-samples/faq-accordion" />

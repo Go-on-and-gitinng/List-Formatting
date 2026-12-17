@@ -22,7 +22,7 @@ This format can be applied to any column type within a document library.
 
 Solution|Author(s)
 --------|---------
-generic-open-file-as-pdf.json | [Russell Gove](https://github.com/russgove) ([@russgove](https://twitter.com/rossgove))
+generic-open-file-as-pdf.json | [Russell Gove](https://github.com/russgove)
 
 ## Version history
 
@@ -38,4 +38,4 @@ Version|Date|Comments
 
 ## Additional notes
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/column-samples/generic-open-file-as-pdf" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/column-samples/generic-open-file-as-pdf" />

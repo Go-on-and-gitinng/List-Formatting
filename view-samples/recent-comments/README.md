@@ -18,7 +18,7 @@ The view itself is sorted by `Created` in descending order (Newest to Oldest) an
 
 Solution|Author(s)
 --------|---------
-recent-comments.json | [Chris Kent](https://github.com/thechriskent) ([@thechriskent](https://twitter.com/thechriskent))
+recent-comments.json | [Chris Kent](https://github.com/thechriskent)
 
 ## Version history
 
@@ -35,4 +35,4 @@ Version|Date|Comments
 ## Additional notes
 None
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/view-samples/recent-comments" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/view-samples/recent-comments" />

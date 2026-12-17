@@ -17,7 +17,7 @@ This sample demonstrates displaying Microsoft Teams chat link to chat with owner
 
 Solution|Author(s)
 --------|---------
-teams-chat-task-owner-footer.json | [Ganesh Sanap](https://github.com/ganesh-sanap) ([@ganeshsanap20](https://twitter.com/ganeshsanap20))
+teams-chat-task-owner-footer.json | [Ganesh Sanap](https://github.com/ganesh-sanap)
 
 ## Version history
 
@@ -36,4 +36,4 @@ Microsoft Teams chat link uses deep link.
 
 - [Navigate to a chat](https://learn.microsoft.com/microsoftteams/platform/concepts/build-and-test/deep-links#navigate-to-a-chat)
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/form-samples/teams-chat-task-owner-footer" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/form-samples/teams-chat-task-owner-footer" />

@@ -40,8 +40,8 @@ These requirements are the same as above except that icons and images are not ne
 
 Solution|Author(s)
 --------|---------
-stat-comparison-chart.json | [Anoop Tatti](https://github.com/anoopt) ([@anooptells](https://twitter.com/anooptells))
-stat-comparison-chart-without-images.json | [Anoop Tatti](https://github.com/anoopt) ([@anooptells](https://twitter.com/anooptells))
+stat-comparison-chart.json | [Anoop Tatti](https://github.com/anoopt)
+stat-comparison-chart-without-images.json | [Anoop Tatti](https://github.com/anoopt)
 
 ## Version history
 
@@ -52,4 +52,4 @@ Version |Date              |Comments
 ## Disclaimer
 **THIS CODE IS PROVIDED *AS IS* WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING ANY IMPLIED WARRANTIES OF FITNESS FOR A PARTICULAR PURPOSE, MERCHANTABILITY, OR NON-INFRINGEMENT.**
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/view-samples/stat-comparison-chart" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/view-samples/stat-comparison-chart" />

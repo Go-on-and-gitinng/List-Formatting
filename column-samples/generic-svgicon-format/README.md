@@ -24,7 +24,7 @@ The pattern of using nested conditional operators with equality operators is the
 
 Solution|Author(s)
 --------|---------
-generic-svgicon-format.json | [Chris Kent](https://github.com/thechriskent) ([@thechriskent](https://twitter.com/thechriskent))
+generic-svgicon-format.json | [Chris Kent](https://github.com/thechriskent)
 
 ## Version history
 
@@ -48,4 +48,4 @@ The icons used were adapted from Font Awesome which is available under the [Crea
 
 > An additional version using Abstract Tree Syntax (AST) is also provided for environments where the Excel-style expressions are not supported.
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/column-samples/generic-svgicon-format" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/column-samples/generic-svgicon-format" />

@@ -10,7 +10,7 @@
       "This sample customizes a date column to look like a page-a-day calendar. It does this by using the date part functions (\u0060getDate\u0060, \u0060getMonth\u0060, and \u0060getYear\u0060)."
     ],
     "creationDateTime": "2020-10-17T00:00:00.000Z",
-    "updateDateTime": "2022-10-02T00:00:00.000Z",
+    "updateDateTime": "2025-10-01T00:00:00.000Z",
     "products": [
       "SharePoint",
       "Microsoft Lists"
@@ -34,11 +34,11 @@
       },
       {
         "key": "FORMATTING-TOKENS",
-        "value": ""
+        "value": "@now"
       },
       {
         "key": "FORMATTING-OPERATORS",
-        "value": "Date, floor, getDate, getMonth, getYear, split, Number"
+        "value": "floor, getDate, getMonth, getYear, split, Number, substring, toDateString, toString, ceiling, Date"
       },
       {
         "key": "FORMATTING-ACTIONS",
@@ -46,11 +46,11 @@
       },
       {
         "key": "FORMATTING-FEATURES",
-        "value": ""
+        "value": "forEach"
       },
       {
         "key": "CLASSES",
-        "value": "ms-fontColor-themePrimary, ms-fontWeight-bold, ms-bgColor-themePrimary, ms-fontColor-white, ms-borderColor-themePrimary, ms-fontSize-20"
+        "value": "ms-fontColor-themePrimary, ms-fontWeight-bold, ms-bgColor-themePrimary, ms-fontColor-white, ms-borderColor-themePrimary, ms-fontSize-20,  ms-fontSize-18"
       }
     ],
     "thumbnails": [
@@ -66,6 +66,11 @@
         "gitHubAccount": "tecchan1107",
         "pictureUrl": "https://github.com/tecchan1107.png",
         "name": "Tetsuya Kawahara"
+      },
+      {
+        "gitHubAccount": "watana2",
+        "pictureUrl": "https://github.com/watana2.png",
+        "name": "Watana"
       }
     ],
     "references": [
@@ -76,8 +81,13 @@
       },
       {
         "name": "Zeller's congruence",
-        "description": "Details on how to calculate the day of the week",
+        "description": "Details on how to calculate the day of the week.",
         "url": "https://en.wikipedia.org/wiki/Zeller%27s_congruence"
+      },
+      {
+        "name": "Tomohiko Sakamoto's methods",
+        "description": "A precomputed lookup table of month offsets used to calculate the day of the week.",
+        "url": "https://en.wikipedia.org/wiki/Determination_of_the_day_of_the_week"
       }
     ]
   }

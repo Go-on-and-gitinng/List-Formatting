@@ -20,8 +20,8 @@ An additional format is included to illustrate how to apply the same visualizati
 
 Solution|Author(s)
 --------|---------
-number-data-bar.json | [SharePoint Team](https://github.com/SharePoint) ([@m365dev](https://twitter.com/m365dev))
-percent-data-bar.json | [Chris Kent](https://github.com/thechriskent) ([@thechriskent](https://twitter.com/thechriskent))
+number-data-bar.json | [SharePoint Team](https://github.com/SharePoint)
+percent-data-bar.json | [Chris Kent](https://github.com/thechriskent)
 
 ## Version history
 
@@ -46,4 +46,4 @@ A similar wizard is also included in the [Column Formatter](https://github.com/S
 
 > Additional versions using Abstract Tree Syntax (AST) are also provided for environments where the Excel-style expressions are not supported.
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/column-samples/number-data-bar" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/column-samples/number-data-bar" />

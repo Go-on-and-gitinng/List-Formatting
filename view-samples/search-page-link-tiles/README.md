@@ -44,7 +44,7 @@ Related Link: [Export an Excel table to SharePoint: gallery view layout not avai
 
 Solution|Author(s)
 --------|---------
-search-page-link-tiles.json | [Tetsuya Kawahara](https://github.com/tecchan1107) ([@techan_k](https://twitter.com/techan_k))
+search-page-link-tiles.json | [Tetsuya Kawahara](https://github.com/tecchan1107)
 
 ## Version history
 
@@ -59,11 +59,11 @@ Version |Date            |Comments
 
 ## Additional notes
 
-- This sample was inspired by [Ai Hirano's post](https://twitter.com/ai_yamasaki/status/1545353487533232130).
+- This sample was inspired by [Ai Hirano's post](https://x.com/ai_yamasaki/status/1545353487533232130).
 - The following documents describe the managed property and the search query.
   - [Manage the search schema in SharePoint | Microsoft Learn](https://learn.microsoft.com/sharepoint/manage-search-schema)
   - [Keyword Query Language (KQL) syntax reference | Microsoft Learn](https://learn.microsoft.com/sharepoint/dev/general-development/keyword-query-language-kql-syntax-reference)
 - [SharePoint Search Query Tool](https://github.com/pnp/PnP-Tools/tree/master/Solutions/SharePoint.Search.QueryTool) allows you to see what values are set for which managed properties, which is very helpful when building a query.
-- Using [PnP Modern Serach](https://microsoft-search.github.io/pnp-modern-search/), you can place search-related web parts on the page.
+- Using [PnP Modern Search](https://microsoft-search.github.io/pnp-modern-search/), you can place search-related web parts on the page.
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/view-samples/search-page-link-tiles" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/view-samples/search-page-link-tiles" />

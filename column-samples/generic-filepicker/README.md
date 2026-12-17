@@ -13,7 +13,7 @@ This sample demonstrates how to prompt users to copy a file link from a specific
 
 Solution|Author(s)
 --------|---------
-generic-filepicker.json | [André Lage](https://github.com/aaclage) ([@aaclage](https://twitter.com/aaclage))
+generic-filepicker.json | [André Lage](https://github.com/aaclage)
 
 - Replace `[replaceUrlPathtoLibrary]` with path to SharePoint Library, sample: '/SiteAssets/'
 
@@ -28,4 +28,4 @@ Version|Date|Comments
 
 ---
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/column-samples/generic-filepicker" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/column-samples/generic-filepicker" />

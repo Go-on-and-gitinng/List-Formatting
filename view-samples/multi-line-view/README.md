@@ -15,7 +15,7 @@ This example uses the `rowFormatter` element, which totally overrides the render
 
 Solution|Author(s)
 --------|---------
-multi-line-view.json | [Lincoln DeMaris](https://github.com/ldemaris) ([@LincedLists](https://twitter.com/LincedLists))
+multi-line-view.json | [Lincoln DeMaris](https://github.com/ldemaris)
 
 ## Version history
 
@@ -32,4 +32,4 @@ Version|Date|Comments
 ## Additional notes
 None
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/view-samples/multi-line-view" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/view-samples/multi-line-view" />

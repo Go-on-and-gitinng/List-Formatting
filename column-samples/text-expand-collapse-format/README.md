@@ -19,7 +19,7 @@ Expand | Yes/No - default value **"No"**
 
 Solution|Author(s)
 --------|---------
-text-expand-collapse-format.json | [André Lage](https://github.com/aaclage) ([@aaclage](https://twitter.com/aaclage))
+text-expand-collapse-format.json | [André Lage](https://github.com/aaclage)
 
 ## Version history
 
@@ -35,4 +35,4 @@ Version|Date|Comments
 
 ## Additional notes
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/column-samples/text-expand-collapse-format" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/column-samples/text-expand-collapse-format" />

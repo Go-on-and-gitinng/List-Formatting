@@ -27,8 +27,8 @@ An additional format, bulletin-board-format-with-buttons.json is provided that d
 
 Solution|Author(s)
 --------|---------
-bulletin-board.json | [Chris Kent](https://github.com/thechriskent) ([@thechriskent](https://twitter.com/thechriskent))
-bulletin-board-with-buttons.json | [Chris Kent](https://github.com/thechriskent) ([@thechriskent](https://twitter.com/thechriskent))
+bulletin-board.json | [Chris Kent](https://github.com/thechriskent)
+bulletin-board-with-buttons.json | [Chris Kent](https://github.com/thechriskent)
 
 ## Version history
 
@@ -48,4 +48,4 @@ Using the `customRowAction` with an `action` of `defaultClick` creates a great w
 
 ![Master Detail View](./assets/BulletinBoardDetails.gif)
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/view-samples/bulletin-board" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/view-samples/bulletin-board" />

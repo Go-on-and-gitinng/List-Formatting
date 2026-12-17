@@ -12,7 +12,7 @@ None
 
 Solution|Author(s)
 --------|---------
-blank-header.json | [Chris Kent](https://github.com/thechriskent) ([@thechriskent](https://twitter.com/thechriskent))
+blank-header.json | [Chris Kent](https://github.com/thechriskent)
 
 
 ## Version history
@@ -30,4 +30,4 @@ None
 **THIS CODE IS PROVIDED *AS IS* WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING ANY IMPLIED WARRANTIES OF FITNESS FOR A PARTICULAR PURPOSE, MERCHANTABILITY, OR NON-INFRINGEMENT.**
 
 > Update telemetry url below to replace "readme-template" with the internal name of your sample (same as the containing folder)
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/form-samples/blank-header" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/form-samples/blank-header" />

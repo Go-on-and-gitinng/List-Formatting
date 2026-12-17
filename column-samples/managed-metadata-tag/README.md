@@ -12,8 +12,8 @@ This format can be applied to a Managed Metadata column. Or it can be applied to
 
 Solution|Author(s)
 --------|---------
-managed-metadata-tag-single-value.json | [Tetsuya Kawahara](https://github.com/tecchan1107) ([@techan_k](https://twitter.com/techan_k))
-managed-metadata-tag-multiple-values.json | [Tetsuya Kawahara](https://github.com/tecchan1107) ([@techan_k](https://twitter.com/techan_k))
+managed-metadata-tag.json | [Tetsuya Kawahara](https://github.com/tecchan1107)
+managed-metadata-tag-multiple-values.json | [Tetsuya Kawahara](https://github.com/tecchan1107)
 
 ## Version history
 
@@ -24,4 +24,4 @@ Version |Date               |Comments
 ## Disclaimer
 **THIS CODE IS PROVIDED *AS IS* WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING ANY IMPLIED WARRANTIES OF FITNESS FOR A PARTICULAR PURPOSE, MERCHANTABILITY, OR NON-INFRINGEMENT.**
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/column-samples/managed-metadata-tag" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/column-samples/managed-metadata-tag" />

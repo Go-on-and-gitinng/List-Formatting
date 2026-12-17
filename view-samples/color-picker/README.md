@@ -27,9 +27,9 @@ ColorF | Single lines of text
 
 Solution|Author(s)
 --------|---------
-color-picker.json | [André Lage](https://github.com/aaclage) ([@aaclage](https://twitter.com/aaclage))
-color-picker-12Sections-palette.json | [André Lage](https://github.com/aaclage) ([@aaclage](https://twitter.com/aaclage))
-color-picker-basic-palette.json | [André Lage](https://github.com/aaclage) ([@aaclage](https://twitter.com/aaclage))
+color-picker.json | [André Lage](https://github.com/aaclage)
+color-picker-12Sections-palette.json | [André Lage](https://github.com/aaclage)
+color-picker-basic-palette.json | [André Lage](https://github.com/aaclage)
 
 ## Version history
 
@@ -46,4 +46,4 @@ Version|Date|Comments
 ## Additional notes
 None
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/view-samples/color-picker" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/view-samples/color-picker" />

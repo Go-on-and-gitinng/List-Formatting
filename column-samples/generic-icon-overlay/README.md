@@ -1,4 +1,4 @@
-# Icon Overlays [![Live Preview in Microsoft Lists](../../assets/mslists-livepreview.png)](https://lists.live.com/:l:/g/personal/9a047f63f4e26abf/FJtVGK9R4VVIvJszNCR4OtgBYrCAzX_f6rra6dACxzKQmQ?e=fYH1aF "Live Preview in Microsoft Lists") [![Help](../../assets/info-light.png#gh-light-mode-only)](https://pnp.github.io/List-Formatting/gettingstarted/ "Help")[![Help](../../assets/info-Dark.png#gh-dark-mode-only)](https://pnp.github.io/List-Formatting/gettingstarted/ "Help")
+# Icon Overlays [![Live Preview in Microsoft Lists](../../assets/mslists-livepreview.png)](https://lists.live.com/:l:/g/personal/9a047f63f4e26abf/FJtVGK9R4VVIvJszNCR4OtgBYrCAzX_f6rra6dACxzKQmQ?e=fYH1aF "Live Preview in Microsoft Lists") [![Help](../../assets/Info-Light.png#gh-light-mode-only)](https://pnp.github.io/List-Formatting/gettingstarted/ "Help")[![Help](../../assets/Info-Dark.png#gh-dark-mode-only)](https://pnp.github.io/List-Formatting/gettingstarted/ "Help")
 
 ## Summary
 You can UI Fabric Icons within your column and view formats. This sample demonstrates combining multiple icons by overlaying to create colorful icons that can indicate more information than a single icon can.
@@ -45,9 +45,9 @@ This is a very basic sample that simply displays a Cat icon and is helpful for d
 
 Solution|Author(s)
 --------|---------
-generic-icon-overlay.json | [Chris Kent](https://github.com/thechriskent) ([@thechriskent](https://twitter.com/thechriskent))
-simple-icon.json | [Chris Kent](https://github.com/thechriskent) ([@thechriskent](https://twitter.com/thechriskent))
-generic-icon-overlay-multiple.json | [Chris Kent](https://github.com/thechriskent) ([@thechriskent](https://twitter.com/thechriskent))
+generic-icon-overlay.json | [Chris Kent](https://github.com/thechriskent)
+simple-icon.json | [Chris Kent](https://github.com/thechriskent)
+generic-icon-overlay-multiple.json | [Chris Kent](https://github.com/thechriskent)
 
 ## Version history
 
@@ -61,4 +61,4 @@ Version|Date|Comments
 ---
 
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/column-samples/generic-icon-overlay" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/column-samples/generic-icon-overlay" />

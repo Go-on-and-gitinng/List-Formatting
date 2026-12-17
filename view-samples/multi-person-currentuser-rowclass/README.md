@@ -14,7 +14,7 @@ By using the Office UI Fabric color classes for themes, we can ensure our format
 
 Solution|Author(s)
 --------|---------
-multi-person-currentuser-rowclass.json | [Chris Kent](https://github.com/thechriskent) ([@thechriskent](https://twitter.com/thechriskent))
+multi-person-currentuser-rowclass.json | [Chris Kent](https://github.com/thechriskent)
 ## Version history
 
 Version|Date|Comments
@@ -30,4 +30,4 @@ Version|Date|Comments
 
 This sample works for **both** single and multi-select person fields.However, an additional sample is available intended for use with single-select person fields: [person-currentuser-rowclass](../person-currentuser-rowclass). It is a simpler sample intended to show how to use the `@me` operator.
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/view-samples/multi-person-currentuser-rowclass" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/view-samples/multi-person-currentuser-rowclass" />

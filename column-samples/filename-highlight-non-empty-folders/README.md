@@ -23,8 +23,8 @@ Unfortunately, customRowAction doesn't support creating a shortcut to OneDrive y
 
 Solution|Author(s)
 --------|---------
-filename-highlight-non-empty-folders | [Moritz Lickert](https://github.com/MoeIcI)
-filename-highlight-non-empty-folders-with-buttons | [Moritz Lickert](https://github.com/MoeIcI)
+filename-highlight-non-empty-folders.json | [Moritz Lickert](https://github.com/MoeIcI)
+filename-highlight-non-empty-folders-with-buttons.json | [Moritz Lickert](https://github.com/MoeIcI)
 
 
 ## Version history
@@ -38,4 +38,4 @@ Version|Date|Comments
 **THIS CODE IS PROVIDED *AS IS* WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING ANY IMPLIED WARRANTIES OF FITNESS FOR A PARTICULAR PURPOSE, MERCHANTABILITY, OR NON-INFRINGEMENT.**
 
 ---
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/column-samples/filename-highlight-non-empty-folders" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/column-samples/filename-highlight-non-empty-folders" />

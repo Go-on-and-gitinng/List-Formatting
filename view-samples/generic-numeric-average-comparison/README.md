@@ -26,7 +26,7 @@ In addition to the numeric average calculation displayed within each quarter, th
 
 Solution|Author(s)
 --------|---------
-generic-numeric-average-comparison.json | [David Warner II](https://github.com/PopWarner) ([@DavidWarnerII](https://twitter.com/davidwarnerii))
+generic-numeric-average-comparison.json | [David Warner II](https://github.com/PopWarner)
 
 
 ## Version history
@@ -46,4 +46,4 @@ Using the `customRowAction` with an `action` of `defaultClick` creates a great w
 
 
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/view-samples/generic-numeric-average-comparison" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/view-samples/generic-numeric-average-comparison" />

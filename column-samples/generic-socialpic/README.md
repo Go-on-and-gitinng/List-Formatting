@@ -25,7 +25,7 @@ This format expects to be applied to a text based column containing the username
 
 Solution|Author(s)
 --------|---------
-generic-socialpic.json | [David Warner II](https://github.com/PopWarner) ([@DavidWarnerII](https://twitter.com/davidwarnerii))
+generic-socialpic.json | [David Warner II](https://github.com/PopWarner)
 
 ## Version history
 
@@ -48,4 +48,4 @@ A similar wizard is also included in the [Column Formatter](https://github.com/S
 
 > An additional version using Abstract Tree Syntax (AST) is also provided for environments where the Excel-style expressions are not supported.
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/column-samples/generic-socialpic" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/column-samples/generic-socialpic" />

@@ -22,8 +22,8 @@ A similar technique could be used for adding any text to existing data or empty 
 
 Solution|Author(s)
 --------|---------
-currency-symbol-concatenation.json | [S Merchant](https://github.com/sohailmerchant) ([@sohailmerchant](https://twitter.com/sohailmerchant))
-addsymbolonly.json | [S Merchant](https://github.com/sohailmerchant) ([@sohailmerchant](https://twitter.com/sohailmerchant))
+currency-symbol-concatenation.json | [S Merchant](https://github.com/sohailmerchant)
+addsymbolonly.json | [S Merchant](https://github.com/sohailmerchant)
 
 ## Version history
 
@@ -41,4 +41,4 @@ Version|Date|Comments
 
 > Additional versions using Abstract Tree Syntax (AST) are also provided for environments where the Excel-style expressions are not supported.
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/column-samples/currency-symbol-concatenation" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/column-samples/currency-symbol-concatenation" />

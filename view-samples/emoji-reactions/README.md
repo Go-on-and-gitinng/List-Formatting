@@ -31,8 +31,8 @@ Here's how the storage looks behind the scenes:
 
 Solution|Author(s)
 --------|---------
-emoji-reactions.json | [André Lage](https://github.com/aaclage) ([@aaclage](https://twitter.com/aaclage))
-emoji-reactions-count.json | [André Lage](https://github.com/aaclage) ([@aaclage](https://twitter.com/aaclage))
+emoji-reactions.json | [André Lage](https://github.com/aaclage)
+emoji-reactions-count.json | [André Lage](https://github.com/aaclage)
 
 ## Version history
 
@@ -49,4 +49,4 @@ Version|Date|Comments
 ## Additional notes
 None
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/view-samples/emoji-reactions" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/view-samples/emoji-reactions" />

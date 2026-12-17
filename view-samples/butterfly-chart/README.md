@@ -19,7 +19,7 @@ This example shows values from 0 to 500. You can adjust this scale by changing t
 
 Solution|Author(s)
 --------|---------
-butterfly-chart.json | [Tetsuya Kawahara](https://github.com/tecchan1107) ([@techan_k](https://twitter.com/techan_k))
+butterfly-chart.json | [Tetsuya Kawahara](https://github.com/tecchan1107)
 
 ## Version history
 
@@ -31,4 +31,4 @@ Version |Date              |Comments
 ## Disclaimer
 **THIS CODE IS PROVIDED *AS IS* WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING ANY IMPLIED WARRANTIES OF FITNESS FOR A PARTICULAR PURPOSE, MERCHANTABILITY, OR NON-INFRINGEMENT.**
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/view-samples/butterfly-chart" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/view-samples/butterfly-chart" />

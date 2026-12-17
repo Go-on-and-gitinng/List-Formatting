@@ -12,7 +12,7 @@ This sample demonstrates how to use a Location column to display details and a M
 
 Solution|Author(s)
 --------|---------
-location-bing-maps.json | [André Lage](https://github.com/aaclage) ([@aaclage](https://twitter.com/aaclage))
+location-bing-maps.json | [André Lage](https://github.com/aaclage)
 
 ## Version history
 
@@ -25,4 +25,4 @@ Version|Date|Comments
 
 ---
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/column-samples/location-bing-maps" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/column-samples/location-bing-maps" />

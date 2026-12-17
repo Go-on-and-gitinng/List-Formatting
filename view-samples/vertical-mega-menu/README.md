@@ -53,7 +53,7 @@ This sample demonstrates the use of multi lines of text column value and the `sp
 
 Solution|Author(s)
 --------|---------
-vertical-mega-menu.json | [Tetsuya Kawahara](https://github.com/tecchan1107) ([@techan_k](https://twitter.com/techan_k))
+vertical-mega-menu.json | [Tetsuya Kawahara](https://github.com/tecchan1107)
 
 ## Version history
 
@@ -67,4 +67,4 @@ Version |Date              |Comments
 ## Additional notes
 - [Fluent UI Icons](https://developer.microsoft.com/fluentui#/styles/web/icons)
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/view-samples/vertical-mega-menu" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/view-samples/vertical-mega-menu" />

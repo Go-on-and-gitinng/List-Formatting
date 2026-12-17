@@ -23,7 +23,7 @@ The format assumes a value between 0 and 10 (and is converting to a percentage).
 
 Solution|Author(s)
 --------|---------
-gauge-aggregate-footer.json | [Chris Kent](https://github.com/thechriskent) ([@thechriskent](https://twitter.com/thechriskent))
+gauge-aggregate-footer.json | [Chris Kent](https://github.com/thechriskent)
 
 ## Version history
 
@@ -40,4 +40,4 @@ Version|Date|Comments
 ## Additional notes
 None
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/view-samples/gauge-aggregate-footer" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/view-samples/gauge-aggregate-footer" />

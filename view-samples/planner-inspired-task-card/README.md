@@ -25,7 +25,7 @@ The `Status` column expects the following choice values:
 
 Solution|Author(s)
 --------|---------
-planner-inspired-task-card.json | [April Dunnam](https://github.com/aprildunnam) ([@aprildunnam](https://twitter.com/aprildunnam))
+planner-inspired-task-card.json | [April Dunnam](https://github.com/aprildunnam)
 
 ## Version history
 
@@ -44,4 +44,4 @@ This format takes advantage of `CustomRowActions` to enable the `defaultClick` a
 
 ![Custom Actions in Action](./assets/screenshot.gif)
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/view-samples/planner-inspired-task-card" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/view-samples/planner-inspired-task-card" />

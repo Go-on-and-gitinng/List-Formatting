@@ -25,7 +25,7 @@ This sample creates a quiz with multiple choice questions. The tile view and cus
 
 Solution|Author(s)
 --------|---------
-quiz.json | [Anand Ragav](https://github.com/anandragav) ([@anandVragav](https://twitter.com/anandVragav))
+quiz.json | [Anand Ragav](https://github.com/anandragav)
 
 ## Version history
 
@@ -43,4 +43,4 @@ Version|Date|Comments
 
 - None
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/view-samples/quiz" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/view-samples/quiz" />

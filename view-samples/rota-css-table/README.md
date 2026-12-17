@@ -27,7 +27,7 @@ Included in the sample is a site script that will create the list as needed. How
 
 Solution|Author(s)
 --------|---------
-rota-css-table.json | [Ariel Kropp](https://github.com/arielkropp) ([@arielkropp](https://twitter.com/arielkropp))
+rota-css-table.json | [Ariel Kropp](https://github.com/arielkropp)
 
 ## Version history
 
@@ -38,4 +38,4 @@ Version|Date|Comments
 ## Disclaimer
 **THIS CODE IS PROVIDED *AS IS* WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING ANY IMPLIED WARRANTIES OF FITNESS FOR A PARTICULAR PURPOSE, MERCHANTABILITY, OR NON-INFRINGEMENT.**
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/view-samples/rota-css-table" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/view-samples/rota-css-table" />

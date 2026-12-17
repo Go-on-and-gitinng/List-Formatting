@@ -41,7 +41,7 @@ You need the `TweetFormattedDate` Calculated Column so that it only shows the cu
 
 Solution|Author(s)
 --------|---------
-twitter-timeline.json | [April Dunnam](https://github.com/aprildunnam) ([@aprildunnam](https://twitter.com/aprildunnam))
+twitter-timeline.json | [April Dunnam](https://github.com/aprildunnam)
 
 ## Version history
 
@@ -54,4 +54,4 @@ Version|Date|Comments
 
 ---
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/view-samples/twitter-timeline" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/view-samples/twitter-timeline" />

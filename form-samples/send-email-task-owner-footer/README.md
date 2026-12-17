@@ -17,8 +17,8 @@ This sample demonstrates displaying Email link to send an email to owner of the 
 
 Solution|Author(s)
 --------|---------
-send-email-task-owner-footer.json | [Ganesh Sanap](https://github.com/ganesh-sanap) ([@ganeshsanap20](https://twitter.com/ganeshsanap20))
-send-email-task-owner-footer-outlook-web.json |  [Ganesh Sanap](https://github.com/ganesh-sanap) ([@ganeshsanap20](https://twitter.com/ganeshsanap20)) & [Tetsuya Kawahara](https://github.com/tecchan1107) ([@techan_k](https://twitter.com/techan_k))
+send-email-task-owner-footer.json | [Ganesh Sanap](https://github.com/ganesh-sanap)
+send-email-task-owner-footer-outlook-web.json |  [Ganesh Sanap](https://github.com/ganesh-sanap) & [Tetsuya Kawahara](https://github.com/tecchan1107)
 
 ## Version history
 
@@ -31,4 +31,4 @@ Version |Date             |Comments
 
 **THIS CODE IS PROVIDED *AS IS* WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING ANY IMPLIED WARRANTIES OF FITNESS FOR A PARTICULAR PURPOSE, MERCHANTABILITY, OR NON-INFRINGEMENT.**
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/form-samples/send-email-task-owner-footer" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/form-samples/send-email-task-owner-footer" />

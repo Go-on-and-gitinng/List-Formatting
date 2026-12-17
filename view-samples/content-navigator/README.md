@@ -18,8 +18,8 @@ The sample utilizes the `@rowIndex` magic string to generate the anchor links. T
 
 Solution|Author(s)
 --------|---------
-content-navigator.json | [Chris Kent](https://github.com/thechriskent) ([@thechriskent](https://twitter.com/thechriskent))
-content-navigator-links.json | [Chris Kent](https://github.com/thechriskent) ([@thechriskent](https://twitter.com/thechriskent))
+content-navigator.json | [Chris Kent](https://github.com/thechriskent)
+content-navigator-links.json | [Chris Kent](https://github.com/thechriskent)
 
 ## Version history
 
@@ -32,4 +32,4 @@ Version|Date|Comments
 
 ---
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/view-samples/content-navigator" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/view-samples/content-navigator" />

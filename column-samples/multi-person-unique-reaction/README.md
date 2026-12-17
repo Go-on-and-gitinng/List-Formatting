@@ -18,8 +18,8 @@ A user can only either like or dislike an item, if an item is liked by the curre
 
 Solution|Author(s)
 --------|---------
-multi-person-unique-reaction.json | [Michel Mendes](https://github.com/michelcarlo) [(@michelcarlo)](https://twitter.com/michelcarlo)
-multi-person-unique-reaction-dislike.json | [Michel Mendes](https://github.com/michelcarlo) [(@michelcarlo)](https://twitter.com/michelcarlo)
+multi-person-unique-reaction.json | [Michel Mendes](https://github.com/michelcarlo)
+multi-person-unique-reaction-dislike.json | [Michel Mendes](https://github.com/michelcarlo)
 
 ## Version history
 
@@ -31,4 +31,4 @@ Version |Date          |Comments
 **THIS CODE IS PROVIDED *AS IS* WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING ANY IMPLIED WARRANTIES OF FITNESS FOR A PARTICULAR PURPOSE, MERCHANTABILITY, OR NON-INFRINGEMENT.**
 ##
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/column-samples/multi-person-unique-reaction" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/column-samples/multi-person-unique-reaction" />

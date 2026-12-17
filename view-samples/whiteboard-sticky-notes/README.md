@@ -22,7 +22,7 @@ This sample creates a whiteboard-styled sticky notes that displays information. 
 
 Solution|Author(s)
 --------|---------
-whiteboard-sticky-notes.json | [Anand Ragav](https://github.com/anandragav) ([@anandVragav](https://twitter.com/anandVragav))
+whiteboard-sticky-notes.json | [Anand Ragav](https://github.com/anandragav)
 
 ## Version history
 
@@ -40,4 +40,4 @@ Version|Date|Comments
 
 - None
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/view-samples/whiteboard-sticky-notes" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/view-samples/whiteboard-sticky-notes" />

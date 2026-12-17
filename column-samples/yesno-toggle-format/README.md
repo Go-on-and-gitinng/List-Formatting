@@ -12,9 +12,9 @@ This format can be applied to a Yes/No column.
 
 Solution|Author(s)
 --------|---------
-yesno-toggle-format.json | [Tetsuya Kawahara](https://github.com/tecchan1107) ([@techan_k](https://twitter.com/techan_k))
-yesno-toggle-icon-format.json | [Tetsuya Kawahara](https://github.com/tecchan1107) ([@techan_k](https://twitter.com/techan_k))
-yesno-toggle-emoji-format.json | [Tetsuya Kawahara](https://github.com/tecchan1107) ([@techan_k](https://twitter.com/techan_k))
+yesno-toggle-format.json | [Tetsuya Kawahara](https://github.com/tecchan1107)
+yesno-toggle-icon-format.json | [Tetsuya Kawahara](https://github.com/tecchan1107)
+yesno-toggle-emoji-format.json | [Tetsuya Kawahara](https://github.com/tecchan1107)
 
 ## Version history
 
@@ -32,4 +32,4 @@ Version |Date              |Comments
 
 There is also a way to implement this with SPFx Extension, available from PnP: [React Toggle Field Customizer](https://github.com/pnp/sp-dev-fx-extensions/tree/main/samples/react-field-toggle)
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/column-samples/yesno-toggle-format" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/column-samples/yesno-toggle-format" />

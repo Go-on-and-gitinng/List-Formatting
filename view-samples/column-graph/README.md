@@ -37,7 +37,7 @@ In the sample, the height of the parent div is set to 800px and the child div ca
 
 Solution|Author(s)
 --------|---------
-column-graph.json | [Anoop Tatti](https://github.com/anoopt) ([@anooptells](https://twitter.com/anooptells))
+column-graph.json | [Anoop Tatti](https://github.com/anoopt)
 
 ## Version history
 
@@ -50,4 +50,4 @@ Version|Date|Comments
 
 ---
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/view-samples/column-graph" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/view-samples/column-graph" />

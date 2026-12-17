@@ -23,7 +23,7 @@ This sample demonstrates how to display Praise Cards. By creating a Praise Card,
 
 Solution|Author(s)
 --------|---------
-praise-cards.json | [Tetsuya Kawahara](https://github.com/tecchan1107) ([@techan_k](https://twitter.com/techan_k))
+praise-cards.json | [Tetsuya Kawahara](https://github.com/tecchan1107)
 
 ## Version history
 
@@ -37,4 +37,4 @@ Version |Date             |Comments
 ## Additional notes
 - [Fluent UI Icons](https://developer.microsoft.com/en-us/fluentui#/styles/web/icons)
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/view-samples/praise-cards" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/view-samples/praise-cards" />

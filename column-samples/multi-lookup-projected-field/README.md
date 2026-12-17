@@ -34,8 +34,8 @@ It's ideal to match the formatting properties of the projected fields with the p
 
 Solution|Author(s)
 --------|---------
-multi-lookup-projected-field.json | [Chris Kent](https://github.com/thechriskent) ([@thechriskent](https://twitter.com/thechriskent)), [Tim Hunt](https://github.com/timberrr)
-multi-lookup.json | [Chris Kent](https://github.com/thechriskent) ([@thechriskent](https://twitter.com/thechriskent))
+multi-lookup-projected-field.json | [Chris Kent](https://github.com/thechriskent), [Tim Hunt](https://github.com/timberrr)
+multi-lookup.json | [Chris Kent](https://github.com/thechriskent)
 
 ## Version history
 
@@ -54,4 +54,4 @@ Version|Date|Comments
 - [Use column formatting to customize SharePoint](https://docs.microsoft.com/en-us/sharepoint/dev/declarative-customization/column-formatting#me)
 
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/column-samples/multi-lookup-projected-field" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/column-samples/multi-lookup-projected-field" />

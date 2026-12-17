@@ -20,7 +20,7 @@ PersonChat | Person - check to yes, Allow multiple selections
 
 Solution|Author(s)
 --------|---------
-teams-group-chat-links.json | [André Lage](https://github.com/aaclage) ([@aaclage](https://twitter.com/aaclage))
+teams-group-chat-links.json | [André Lage](https://github.com/aaclage)
 
 ## Version history
 
@@ -37,4 +37,4 @@ Version|Date|Comments
 ## Additional notes
 None
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/view-samples/teams-group-chat-links" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/view-samples/teams-group-chat-links" />

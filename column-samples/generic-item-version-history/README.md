@@ -13,11 +13,11 @@ Since document sets rely on a different style of version history (captured versi
 
 - This format can be applied to any column type, I used a calculated field with the _=""_ formula.
 
-## Author
+## Sample
 
-| Solution                          | Author(s)                                                                           |
-| --------------------------------- | ----------------------------------------------------------------------------------- |
-| generic-item-version-history.json | [Dan Toft](https://github.com/Tanddant) ([@tanddant](https://twitter.com/tanddant)) |
+Solution|Author(s)
+--------|---------
+generic-item-version-history.json | [Dan Toft](https://github.com/Tanddant)
 
 ## Version history
 
@@ -29,4 +29,4 @@ Since document sets rely on a different style of version history (captured versi
 
 **THIS CODE IS PROVIDED *AS IS* WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING ANY IMPLIED WARRANTIES OF FITNESS FOR A PARTICULAR PURPOSE, MERCHANTABILITY, OR NON-INFRINGEMENT.**
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/column-samples/generic-item-version-history" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/column-samples/generic-item-version-history" />

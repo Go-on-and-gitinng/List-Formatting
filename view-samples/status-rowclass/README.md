@@ -12,7 +12,7 @@ This sample applies a class to the entire row based on the value of a choice fie
 
 Solution|Author(s)
 --------|---------
-status-rowclass.json | [Lincoln DeMaris](https://github.com/ldemaris) ([@LincedLists](https://twitter.com/LincedLists))
+status-rowclass.json | [Lincoln DeMaris](https://github.com/ldemaris)
 
 ## Version history
 
@@ -29,4 +29,4 @@ Version|Date|Comments
 ## Additional notes
 None
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/view-samples/status-rowclass" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/view-samples/status-rowclass" />

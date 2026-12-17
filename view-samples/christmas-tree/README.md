@@ -7,7 +7,7 @@ This sample draws a tree across rows in 3 different stages "**alt**" as top, "**
 
 **Christmas Tree with Presents** 
 
-![Christmas Tree](./assets/screenshot-presents.PNG)
+![Christmas Tree](./assets/screenshot-presents.png)
 
 ## View requirements
 - The format expect the following fields:
@@ -29,7 +29,7 @@ GiftSide | Single line of text - options "**Left**" or "**Right**"
 
 Solution|Author(s)
 --------|---------
-christmas-tree.json | [André Lage](https://github.com/aaclage) ([@aaclage](https://twitter.com/aaclage))
+christmas-tree.json | [André Lage](https://github.com/aaclage)
 
 ## Version history
 
@@ -41,4 +41,4 @@ Version|Date|Comments
 ## Disclaimer
 **THIS CODE IS PROVIDED *AS IS* WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING ANY IMPLIED WARRANTIES OF FITNESS FOR A PARTICULAR PURPOSE, MERCHANTABILITY, OR NON-INFRINGEMENT.**
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/view-samples/christmas-tree" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/view-samples/christmas-tree" />

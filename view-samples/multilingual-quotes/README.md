@@ -19,7 +19,7 @@ This sample demonstrates the use of the `@UIlcid` token to change the text displ
 
 Solution|Author(s)
 --------|---------
-multilingual-quotes.json | [Tetsuya Kawahara](https://github.com/tecchan1107) ([@techan_k](https://twitter.com/techan_k))
+multilingual-quotes.json | [Tetsuya Kawahara](https://github.com/tecchan1107)
 
 ## Version history
 
@@ -30,4 +30,4 @@ Version |Date               |Comments
 ## Disclaimer
 **THIS CODE IS PROVIDED *AS IS* WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING ANY IMPLIED WARRANTIES OF FITNESS FOR A PARTICULAR PURPOSE, MERCHANTABILITY, OR NON-INFRINGEMENT.**
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/view-samples/multilingual-quotes" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/view-samples/multilingual-quotes" />

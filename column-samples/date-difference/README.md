@@ -18,7 +18,7 @@ This format can be applied to any column, however it expects the following field
 
 Solution|Author(s)
 --------|---------
-date-difference.json | [Chris Kent](https://github.com/thechriskent) ([@thechriskent](https://twitter.com/thechriskent))
+date-difference.json | [Chris Kent](https://github.com/thechriskent)
 
 ## Version history
 
@@ -35,4 +35,4 @@ Version|Date|Comments
 
 - [Use column formatting to customize SharePoint](https://docs.microsoft.com/en-us/sharepoint/dev/declarative-customization/column-formatting)
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/column-samples/date-difference" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/column-samples/date-difference" />

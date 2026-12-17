@@ -13,7 +13,7 @@ This format can be applied to a Number column (the format expects values from 0-
 
 Solution|Author(s)
 --------|---------
-number-zero-to-ten-rating.json | [Tetsuya Kawahara](https://github.com/tecchan1107) ([@techan_k](https://twitter.com/techan_k))
+number-zero-to-ten-rating.json | [Tetsuya Kawahara](https://github.com/tecchan1107)
 
 ## Version history
 
@@ -24,4 +24,4 @@ Version |Date               |Comments
 ## Disclaimer
 **THIS CODE IS PROVIDED *AS IS* WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING ANY IMPLIED WARRANTIES OF FITNESS FOR A PARTICULAR PURPOSE, MERCHANTABILITY, OR NON-INFRINGEMENT.**
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/column-samples/number-zero-to-ten-rating" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/column-samples/number-zero-to-ten-rating" />

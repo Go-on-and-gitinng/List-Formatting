@@ -38,7 +38,7 @@ We then extract `<the actual link>` using this formula:
 
 Solution|Author(s)
 --------|---------
-multi-choice-links.json | [Anoop Tatti](https://github.com/anoopt) ([@anooptells](https://twitter.com/anooptells))
+multi-choice-links.json | [Anoop Tatti](https://github.com/anoopt)
 multi-choice-links-advanced.json | [Abhijeet Jadhav](https://github.com/TekExpo)
 
 ## Version history
@@ -53,4 +53,4 @@ Version|Date|Comments
 
 ---
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/column-samples/multi-choice-links" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/column-samples/multi-choice-links" />

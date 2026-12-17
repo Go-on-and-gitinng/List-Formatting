@@ -25,8 +25,8 @@ This format expects the following columns to be part of the view:
 
 Solution|Author(s)
 --------|---------
-photo-gallery-with-likes.json | [Lou-i3](https://github.com/Lou-i3) ([@Lou_i3](https://twitter.com/Lou_i3))
-photo-gallery-no-title.json | [Lou-i3](https://github.com/Lou-i3) ([@Lou_i3](https://twitter.com/Lou_i3))
+photo-gallery-with-likes.json | [Lou-i3](https://github.com/Lou-i3)
+photo-gallery-no-title.json | [Lou-i3](https://github.com/Lou-i3)
 
 ## Version history
 
@@ -48,4 +48,4 @@ The file name can also be displayed by setting the `txtContent` property as foll
 "txtContent": "=substring('[$FileLeafRef]',0,lastIndexOf([$FileLeafRef],'.'))"
 ```
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/view-samples/photo-gallery-with-likes" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/view-samples/photo-gallery-with-likes" />

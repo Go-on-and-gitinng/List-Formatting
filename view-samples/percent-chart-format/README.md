@@ -10,7 +10,7 @@ This sample display formatted percent chart row based on icon/emoji/svg and asso
 ![Percent chart format](./assets/PercentageChart1.gif)
 
 ### SVG format
-![Percent chart format](./assets/PercentageChart2.gif)
+![screenshot of the sample](./assets/screenshot.gif)
 
 ## View requirements
 - The format expect the following fields:
@@ -33,9 +33,9 @@ Color | Single line of text - Color for svg.
 
 Solution|Author(s)
 --------|---------
-carsales-format.json | [André Lage](https://twitter.com/aaclage)
-waves-format.json | [André Lage](https://twitter.com/aaclage)
-fishmeat-format.json | [André Lage](https://twitter.com/aaclage)
+percent-chart-format.json | [AndrÃ© Lage](https://github.com/aaclage)
+carsales-format.json | [AndrÃ© Lage](https://github.com/aaclage)
+fishmeat-format.json | [AndrÃ© Lage](https://github.com/aaclage)
 
 ## Version history
 
@@ -47,4 +47,4 @@ Version|Date|Comments
 ## Disclaimer
 **THIS CODE IS PROVIDED *AS IS* WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING ANY IMPLIED WARRANTIES OF FITNESS FOR A PARTICULAR PURPOSE, MERCHANTABILITY, OR NON-INFRINGEMENT.**
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/view-samples/percent-chart-format" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/view-samples/percent-chart-format" />

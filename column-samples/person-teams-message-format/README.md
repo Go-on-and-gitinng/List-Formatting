@@ -5,7 +5,7 @@ This sample is using [Microsoft Teams deep links](https://learn.microsoft.com/mi
 
 - person-teams-message-format-name-picture.json
 
-    ![screenshot of the sample](./assets/screenshot-name-picture.png)
+    ![screenshot of the sample](./assets/screenshot.png)
 
 - person-teams-message-format-name.json
 
@@ -22,9 +22,9 @@ This sample is using [Microsoft Teams deep links](https://learn.microsoft.com/mi
 
 Solution|Author(s)
 --------|---------
-person-teams-message-format-name-picture.json | [Steve Corey](https://github.com/stevecorey365) ([@stevecorey365](https://twitter.com/stevecorey365))
-person-teams-message-format-name.json | [Steve Corey](https://github.com/stevecorey365) ([@stevecorey365](https://twitter.com/stevecorey365))
-person-teams-message-format-picture.json | [Steve Corey](https://github.com/stevecorey365) ([@stevecorey365](https://twitter.com/stevecorey365))
+person-teams-message-format.json | [Steve Corey](https://github.com/stevecorey365)
+person-teams-message-format-name.json | [Steve Corey](https://github.com/stevecorey365)
+person-teams-message-format-picture.json | [Steve Corey](https://github.com/stevecorey365)
 
 ## Version history
 
@@ -35,4 +35,4 @@ Version|Date|Comments
 ## Disclaimer
 **THIS CODE IS PROVIDED *AS IS* WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING ANY IMPLIED WARRANTIES OF FITNESS FOR A PARTICULAR PURPOSE, MERCHANTABILITY, OR NON-INFRINGEMENT.**
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/column-samples/person-teams-message-format" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/column-samples/person-teams-message-format" />

@@ -3,7 +3,7 @@
 ## Summary
 This sample demonstrates changing the value of a number column to a star rating.
 
-- `number-star-rating-theme-color.json` uses the theme color of the site as the color of the star.
+- `number-star-rating.json` uses the theme color of the site as the color of the star.
 - `number-star-rating-custom-color.json` uses the HTML color code as the the color of the star, and in the sample, `#FFB951` is set.
 
 ![screenshot of the sample](./assets/screenshot.png)
@@ -19,8 +19,8 @@ This format can be applied to a Number column (the format expects values from 0-
 
 Solution|Author(s)
 --------|---------
-number-star-rating.json | [Tetsuya Kawahara](https://github.com/tecchan1107) ([@techan_k](https://twitter.com/techan_k))
-number-star-rating-custom-color.json | [Tetsuya Kawahara](https://github.com/tecchan1107) ([@techan_k](https://twitter.com/techan_k))
+number-star-rating.json | [Tetsuya Kawahara](https://github.com/tecchan1107)
+number-star-rating-custom-color.json | [Tetsuya Kawahara](https://github.com/tecchan1107)
 
 ## Version history
 
@@ -31,4 +31,4 @@ Version |Date          |Comments
 ## Disclaimer
 **THIS CODE IS PROVIDED *AS IS* WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING ANY IMPLIED WARRANTIES OF FITNESS FOR A PARTICULAR PURPOSE, MERCHANTABILITY, OR NON-INFRINGEMENT.**
 
-<img src="https://pnptelemetry.azurewebsites.net/list-formatting/column-samples/number-star-rating" />
+<img src="https://m365-visitor-stats.azurewebsites.net/list-formatting/column-samples/number-star-rating" />
